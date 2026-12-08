@@ -111,32 +111,32 @@ export const navigationItems: NavItem[] = [
   },
   {
     label: "Our Story",
-    href: "/our-story",
+    href: "/about",
     subItems: [
       {
         title: "About Us",
-        href: "/our-story/about",
+        href: "/about",
         description: "Our workshop heritage, master artisans, and dedication to craft",
       },
       {
         title: "Craftsmanship",
-        href: "/our-story/craftsmanship",
+        href: "/craftsmanship",
         description: "Sustainable timber harvesting, traditional joinery & natural finishes",
       },
     ],
   },
   {
     label: "Journal",
-    href: "/journal",
+    href: "/blog",
     subItems: [
       {
         title: "Blog",
-        href: "/journal/blog",
+        href: "/blog",
         description: "Stories, woodworking insights, and studio news",
       },
       {
         title: "Craft Guides",
-        href: "/journal/guides",
+        href: "/blog#guides",
         description: "Hardwood care guides, timber selection & preservation advice",
       },
     ],

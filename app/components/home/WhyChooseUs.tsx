@@ -193,7 +193,7 @@ export default function WhyChooseUs({
               </div>
 
               <Link
-                href="/our-story"
+                href="/about"
                 className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-neutral-900 underline decoration-neutral-300 underline-offset-4 transition-colors hover:decoration-neutral-950 hover:text-amber-800 self-start sm:self-auto"
               >
                 <span>Discover Our Story</span>

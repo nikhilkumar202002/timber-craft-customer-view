@@ -304,12 +304,12 @@ export default function Footer() {
             </h3>
             <ul className="space-y-2.5 text-sm">
               {[
-                { title: "Our Story", href: "/our-story/about" },
-                { title: "Our Master Artisans", href: "/our-story/artisans" },
-                { title: "Sustainable Woodcraft", href: "/our-story/craftsmanship" },
-                { title: "Traditional Joinery", href: "/our-story/joinery" },
+                { title: "Our Story", href: "/about" },
+                { title: "Our Master Artisans", href: "/about#artisans" },
+                { title: "Sustainable Woodcraft", href: "/craftsmanship" },
+                { title: "Traditional Joinery", href: "/craftsmanship#joinery" },
                 { title: "Workshop Careers", href: "/careers" },
-                { title: "Environmental Pledge", href: "/our-story/sustainability" },
+                { title: "Environmental Pledge", href: "/craftsmanship#sustainability" },
               ].map((link) => (
                 <li key={link.title}>
                   <Link
@@ -333,11 +333,11 @@ export default function Footer() {
             </h3>
             <ul className="space-y-2.5 text-sm">
               {[
-                { title: "Woodworking Blog", href: "/journal/blog" },
-                { title: "Timber Care & Preservation", href: "/journal/guides/care" },
-                { title: "Hardwood Species Guide", href: "/journal/guides/species" },
-                { title: "Artisan Carving Insights", href: "/journal/insights" },
-                { title: "Customer Gallery", href: "/journal/gallery" },
+                { title: "Woodworking Blog", href: "/blog" },
+                { title: "Timber Care & Preservation", href: "/blog/care-for-teak-wood-sculptures" },
+                { title: "Hardwood Species Guide", href: "/blog/hardwood-species-guide" },
+                { title: "Artisan Carving Insights", href: "/blog/traditional-indian-woodcarving-heritage" },
+                { title: "Customer Gallery", href: "/blog#gallery" },
               ].map((link) => (
                 <li key={link.title}>
                   <Link
