@@ -5,6 +5,7 @@ import AnnouncementBar from "./components/layout/AnnouncementBar";
 import Header from "./components/layout/Header";
 import Footer from "./components/layout/Footer";
 import AuthDrawerProvider from "./components/auth/AuthDrawerProvider";
+import { SITE_URL } from "./lib/site";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   variable: "--font-plus-jakarta-sans",
@@ -12,6 +13,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "TimberCraft - Handcrafted Artisanal Woodwork & Sculptures",
   description: "Handcrafted bespoke wooden idols, trophies, wall hangings, and heirloom decor.",
   icons: {
