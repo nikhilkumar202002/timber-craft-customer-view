@@ -7,7 +7,7 @@ import SectionHeading from "../components/content/SectionHeading";
 import CustomArtworkSection from "../components/home/CustomArtworkSection";
 import FaqAccordion from "../components/content/FaqAccordion";
 import Button from "../components/ui/Button";
-import { BUDGET_OPTIONS } from "../components/custom-artwork/BudgetSelector";
+import { BUDGET_OPTIONS } from "../data/customArtwork";
 import { FAQ_GROUPS } from "../data/faqs";
 
 export const metadata: Metadata = {

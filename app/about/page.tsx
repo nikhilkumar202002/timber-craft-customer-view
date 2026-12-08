@@ -34,7 +34,7 @@ const timeline = [
   { year: "2026", title: "The Next Chapter", text: "A new zero-waste studio and an expanded custom commissions team, serving patrons in over 40 countries." },
 ];
 
-export const artisans = [
+const artisans = [
   { name: "Raghavan Achari", role: "Founder & Master Carver", years: "38 years", speciality: "Sacred iconography", image: "/category/Wooden_Ganesha_Shelf_Display.png" },
   { name: "Meenakshi Vishwakarma", role: "Lead Relief Artist", years: "21 years", speciality: "Wall panels & murals", image: "/category/Wooden_Krishna_Lifestyle_Shot.png" },
   { name: "Imran Qureshi", role: "Joinery Master", years: "26 years", speciality: "Traditional joinery", image: "/category/Wooden_Elephant_Lifestyle.png" },

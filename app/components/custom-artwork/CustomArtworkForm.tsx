@@ -11,7 +11,8 @@ import CustomizationFields, {
   FINISH_OPTIONS,
 } from "./CustomizationFields";
 import ReferenceImageUpload, { ReferenceFile } from "./ReferenceImageUpload";
-import BudgetSelector, { BUDGET_OPTIONS } from "./BudgetSelector";
+import BudgetSelector from "./BudgetSelector";
+import { BUDGET_OPTIONS } from "../../data/customArtwork";
 import Input from "../ui/Input";
 import Select from "../ui/Select";
 import Button from "../ui/Button";
