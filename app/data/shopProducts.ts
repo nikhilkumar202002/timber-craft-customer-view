@@ -188,3 +188,16 @@ export const ALL_SHOP_PRODUCTS: ShopProductItem[] = [
     isCustomizable: true,
   },
 ];
+
+/** Most popular pieces first: review volume weighted by rating. */
+export function rankByPopularity(products: ShopProductItem[]) {
+  return [...products].sort(
+    (a, b) =>
+      b.reviewsCount * b.rating - a.reviewsCount * a.rating || b.rating - a.rating
+  );
+}
+
+/** Newest pieces first (higher id = more recent drop). */
+export function rankByNewest(products: ShopProductItem[]) {
+  return [...products].sort((a, b) => b.id - a.id);
+}

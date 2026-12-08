@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import ShopCatalog from "../../components/products/ShopCatalog";
-import { ALL_SHOP_PRODUCTS } from "../../data/shopProducts";
+import { ALL_SHOP_PRODUCTS, rankByPopularity } from "../../data/shopProducts";
 
 export const metadata: Metadata = {
   title: "Best Sellers | TimberCraft - Handcrafted Artisanal Woodwork",
@@ -10,14 +10,7 @@ export const metadata: Metadata = {
 
 const BEST_SELLER_COUNT = 8;
 
-/** Most popular pieces first: review volume weighted by rating. */
-const BEST_SELLERS = [...ALL_SHOP_PRODUCTS]
-  .sort(
-    (a, b) =>
-      b.reviewsCount * b.rating - a.reviewsCount * a.rating ||
-      b.rating - a.rating
-  )
-  .slice(0, BEST_SELLER_COUNT);
+const BEST_SELLERS = rankByPopularity(ALL_SHOP_PRODUCTS).slice(0, BEST_SELLER_COUNT);
 
 export default function BestSellersPage() {
   return (
