@@ -10,15 +10,22 @@ import Button from "../ui/Button";
 
 interface AuthFormProps {
   mode: "login" | "register";
+  /** Called once sign-in / sign-up succeeds, e.g. to close the auth drawer. */
+  onSuccess?: () => void;
 }
 
-export default function AuthForm({ mode }: AuthFormProps) {
+export default function AuthForm({ mode, onSuccess }: AuthFormProps) {
   const router = useRouter();
   const isRegister = mode === "register";
   const [showPassword, setShowPassword] = useState(false);
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  const finish = () => {
+    onSuccess?.();
+    router.push("/account");
+  };
 
   const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -29,7 +36,10 @@ export default function AuthForm({ mode }: AuthFormProps) {
     setError(null);
     setLoading(true);
     // No auth backend in this static build — continue to the account area.
-    window.setTimeout(() => router.push("/account"), 600);
+    window.setTimeout(() => {
+      setLoading(false);
+      finish();
+    }, 600);
   };
 
   const strength = Math.min(
@@ -41,7 +51,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
     <div className="space-y-5">
       <button
         type="button"
-        onClick={() => router.push("/account")}
+        onClick={finish}
         className="flex w-full items-center justify-center gap-2.5 rounded-xl border border-neutral-200 bg-white px-5 py-3 text-sm font-semibold text-neutral-800 transition-colors hover:border-neutral-950"
       >
         <FcGoogle className="size-5" />

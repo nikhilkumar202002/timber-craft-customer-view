@@ -16,9 +16,11 @@ import {
 } from "react-icons/fi";
 import Navigation, { navigationItems } from "./Navigation";
 import MobileMenu from "./MobileMenu";
+import { useAuthDrawer } from "../auth/AuthDrawerProvider";
 
 export default function Header() {
   const router = useRouter();
+  const { openAuth } = useAuthDrawer();
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [isAccountOpen, setIsAccountOpen] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -165,20 +167,26 @@ export default function Header() {
                       Sign in to your account
                     </p>
                     <div className="mt-3 flex gap-2">
-                      <Link
-                        href="/login"
-                        onClick={() => setIsAccountOpen(false)}
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setIsAccountOpen(false);
+                          openAuth("login");
+                        }}
                         className="flex-1 rounded-lg bg-neutral-950 py-1.5 text-center text-xs font-semibold text-white transition-colors hover:bg-neutral-800"
                       >
                         Sign In
-                      </Link>
-                      <Link
-                        href="/register"
-                        onClick={() => setIsAccountOpen(false)}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setIsAccountOpen(false);
+                          openAuth("register");
+                        }}
                         className="flex-1 rounded-lg border border-neutral-200 py-1.5 text-center text-xs font-semibold text-neutral-800 transition-colors hover:bg-neutral-50"
                       >
                         Register
-                      </Link>
+                      </button>
                     </div>
                   </div>
 
